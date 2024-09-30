@@ -1,4 +1,4 @@
-Welcome to the ceabigr wiki!
+Welcome to the ceasmallr wiki!
 
 - [`<needs link>`]() (Google Doc)
 
